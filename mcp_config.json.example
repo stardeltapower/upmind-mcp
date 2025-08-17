@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "upmind-api": {
+      "command": "python",
+      "args": ["/path/to/upmind-mcp/upmind_mcp.py"],
+      "env": {
+        "UPMIND_API_KEY": "your_upmind_api_key_here",
+        "UPMIND_BRAND_ID": "your_brand_id_here"
+      }
+    }
+  }
+}

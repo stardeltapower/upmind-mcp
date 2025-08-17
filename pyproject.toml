@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upmind-mcp"
+version = "0.1.0"
+description = "Model Context Protocol server for Upmind API"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Upmind MCP Server"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["mcp", "upmind", "api", "model-context-protocol"]
+requires-python = ">=3.8"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.25.0",
+    "pydantic>=2.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/upmind-mcp"
+Repository = "https://github.com/yourusername/upmind-mcp"
+Issues = "https://github.com/yourusername/upmind-mcp/issues"
+
+[project.scripts]
+upmind-mcp = "upmind_mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["upmind_mcp*"]
+
+[tool.setuptools.package-data]
+upmind_mcp = ["*.json", "*.md"]
